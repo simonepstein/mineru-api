@@ -9,7 +9,7 @@ git clone https://github.com/neka-nat/mineru-api.git
 cd mineru-api
 docker compose up
 # GPU
-docker compose up -f docker-compose.gpu.yml
+docker compose -f docker-compose.gpu.yml up 
 ```
 
 ## Request parsing
